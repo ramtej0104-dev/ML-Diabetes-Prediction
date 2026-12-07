@@ -38,5 +38,5 @@ It has 768 rows, 9 columns and no blank cells. Zeros in Glucose, BloodPressure, 
 - PR-AUC: 0.673 (baseline 0.351)
 
 ## Acknowledgements
-Libraries: pandas, NumPy, matplotlib, scikit-learn.
-AI assistance: Claude helped codes
+- Libraries: pandas, NumPy, matplotlib, scikit-learn.
+- AI assistance: Claude helped codes
